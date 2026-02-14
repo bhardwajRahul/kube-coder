@@ -31,9 +31,6 @@ A Helm chart for deploying secure, isolated development workspaces in Kubernetes
       <strong>TTYD terminal interface accessible from browser</strong><br/>
       <sub>Claude built in with environment awareness </sub>
     </td>
-    </tr>
-    <tr>
-
      <td align="center" width="50%">
        <img width="498" height="785" alt="image" src="https://github.com/user-attachments/assets/e654c7b6-1f27-4404-aa6e-fda4addb6b69" />
       <strong>Claude tasks queue with entrypoint into CLI</strong><br/>
