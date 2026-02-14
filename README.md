@@ -9,28 +9,43 @@ A Helm chart for deploying secure, isolated development workspaces in Kubernetes
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/93ec2ac0-f75f-4d5e-99e0-069a70ba14c5" width="250" alt="Dashboard" /><br/>
       <strong>Dashboard</strong><br/>
       <sub>Clean workspace hub with system metrics, service health, and GitHub config</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/34f1b356-22be-40da-bc99-c0a8a2a205a2" width="250" alt="Remote Browser" /><br/>
       <strong>VS Code IDE</strong><br/>
       <sub>Full-featured browser IDE with extensions and terminal access</sub>
     </td>
-    <td align="center" width="25%">
+      </tr>
+  <tr>  
+    <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/dcf81a8a-da6a-42c9-a738-c331cc8aa36d" width="250" alt="VS Code IDE" /><br/>
       <strong>Remote Browser</strong><br/>
       <sub>Full Firefox browser via VNC — test web apps from anywhere</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <img width="707" height="690" alt="TTYD with claude" src="https://github.com/user-attachments/assets/7c3aa084-c52f-4b17-b3b9-059390eeddf1" />
       <strong>TTYD terminal interface accessible from browser</strong><br/>
       <sub>Claude built in with environment awareness </sub>
     </td>
+    </tr>
+    <tr>
+
+     <td align="center" width="50%">
+       <img width="498" height="785" alt="image" src="https://github.com/user-attachments/assets/e654c7b6-1f27-4404-aa6e-fda4addb6b69" />
+      <strong>Claude tasks queue with entrypoint into CLI</strong><br/>
+      <sub> Coordinate multiple claude CLI instances </sub>
+    </td>
+
+    </tr>
+
+   
+
     
-  </tr>
+
 </table>
 
 
