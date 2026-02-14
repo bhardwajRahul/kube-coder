@@ -7,6 +7,11 @@
 
 A Helm chart for deploying secure, isolated development workspaces in Kubernetes. Each workspace provides VS Code IDE, terminal access, and remote browser capabilities, protected by GitHub OAuth2 authentication.
 
+  <strong>Claude tasks queue with entrypoint into CLI</strong><br/>
+      <sub> Coordinate multiple claude CLI instances </sub>
+<img width="498" height="785" alt="image" src="https://github.com/user-attachments/assets/e654c7b6-1f27-4404-aa6e-fda4addb6b69" />
+      
+
 <table>
   <tr>
     <td align="center" width="50%">
@@ -19,7 +24,7 @@ A Helm chart for deploying secure, isolated development workspaces in Kubernetes
       <strong>VS Code IDE</strong><br/>
       <sub>Full-featured browser IDE with extensions and terminal access</sub>
     </td>
-      </tr>
+  </tr>
   <tr>  
     <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/dcf81a8a-da6a-42c9-a738-c331cc8aa36d" width="250" alt="VS Code IDE" /><br/>
@@ -31,19 +36,11 @@ A Helm chart for deploying secure, isolated development workspaces in Kubernetes
       <strong>TTYD terminal interface accessible from browser</strong><br/>
       <sub>Claude built in with environment awareness </sub>
     </td>
-     <td align="center" width="50%">
-       <img width="498" height="785" alt="image" src="https://github.com/user-attachments/assets/e654c7b6-1f27-4404-aa6e-fda4addb6b69" />
-      <strong>Claude tasks queue with entrypoint into CLI</strong><br/>
-      <sub> Coordinate multiple claude CLI instances </sub>
-    </td>
-
-    </tr>
-
-   
-
-    
+  </tr>
 
 </table>
+
+
 
 
 ## Features
